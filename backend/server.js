@@ -21,7 +21,7 @@ app.use(cors());
 app.use(express.json());
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
-app.get("/", (req, res) => {
+app.get("/api/health", (req, res) => {
   res.send("Smart Expense Tracker API is running");
 });
 
